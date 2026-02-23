@@ -1,1 +1,0 @@
-/Users/asil/.openclaw/workspace/guestbook-contract/target/wasm32-unknown-unknown/release/guestbook.wasm: /Users/asil/.openclaw/workspace/guestbook-contract/src/lib.rs /Users/asil/.openclaw/workspace/guestbook-contract/target/near/guestbook_abi.zst
